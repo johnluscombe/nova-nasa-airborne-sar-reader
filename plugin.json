@@ -1,0 +1,12 @@
+{
+    "apiVersion": 1,
+    "id": "nova.nasa-airborne-sar-reader",
+    "name": "NASA Airborne SAR Reader",
+    "main": "index.js",
+    "extensions": ["ann", "slc", "mlc", "grd"],
+    "imageTab": "UAVSAR",
+    "parameters": {
+        "python": "auto",
+        "managedDependencies": true
+    }
+}
