@@ -51,7 +51,7 @@ settings, and regions through the existing source-selection workflow. Slice
 graphs keep their original layer. Changing to a differently sized grid clears an
 incompatible polygon rather than applying it to unrelated pixel coordinates.
 
-**Save** exports the selected layer as a display raster with its current scaling
+**Export** exports the selected layer as a display raster with its current scaling
 and palette. It does not copy a detached annotation/binary file or create a new
 scientific UAVSAR product. Native cropping, CPHD formation, and SIDD creation
 are disabled. Copy complete original product files outside Nova when preserving
@@ -76,7 +76,7 @@ with known values. These are minimal synthetic layout fixtures, not NASA-certifi
 products or real acquisitions; real acquisition validation remains outstanding.
 Regenerate with `python examples/data/uavsar/generate-uavsar.py`. Run
 `python scripts/test-python.py` for numerical/validation checks.
-No new Python dependencies are required beyond bundled NumPy.
+Nova manages the plugin requirements automatically.
 
 Format references: [NASA/JPL PolSAR format](https://uavsar.jpl.nasa.gov/science/documents/polsar-format.html)
 and [annotation structure](https://uavsar.jpl.nasa.gov/science/documents/example_polsar.ann.txt).
