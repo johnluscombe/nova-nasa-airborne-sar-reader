@@ -46,7 +46,7 @@ EQA GRD grids expose latitude/longitude in degrees using the annotation's origin
 and signed increments. No additional half-pixel shift is applied. Missing or
 unsupported coordinate units/projections retain pixel axes.
 
-Scenarios retain the annotation or raster path, selected layer, scaling, display
+Workspaces retain the annotation or raster path, selected layer, scaling, display
 settings, and regions through the existing source-selection workflow. Slice
 graphs keep their original layer. Changing to a differently sized grid clears an
 incompatible polygon rather than applying it to unrelated pixel coordinates.

@@ -1,7 +1,7 @@
 import {
     clickRibbon,
     selectRibbonFor,
-    createScenario,
+    createWorkspace,
     chooseFile
 } from "../support/helpers";
 import { test, expect, python } from "../support/fixtures";
@@ -33,7 +33,7 @@ shutil.rmtree(root)`,
     ]);
 
     const page = await application.firstWindow();
-    const scenario = await createScenario(application, page, profile);
+    const workspace = await createWorkspace(application, page, profile);
 
     await chooseFile(application, archive);
     await clickRibbon(page, "Add Image");
@@ -140,7 +140,7 @@ shutil.rmtree(root)`,
 
     // Reopen from disk to verify persistence beyond the current widget state.
     await clickRibbon(page, "Close");
-    await chooseFile(application, scenario);
+    await chooseFile(application, workspace);
     await clickRibbon(page, "Open");
 
     await expect(

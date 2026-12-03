@@ -62,7 +62,7 @@ Nova's `npm run sdk:refresh` refreshes all adjacent SDK consumers.
 [Supported products and limitations](docs/uavsar.md) describe the current scope.
 [Examples](examples/data/README.md) contain synthetic products for all 16 tested
 layers. These are not real acquisitions or evidence of full-format compliance.
-Old unreleased scenarios using `nova.uavsar` should have their images added again.
+Old unreleased workspaces using `nova.uavsar` should have their images added again.
 
 This is a local repository with no remote or publication configured.
 
