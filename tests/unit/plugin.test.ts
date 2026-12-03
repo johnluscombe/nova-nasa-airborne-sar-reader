@@ -83,3 +83,22 @@ test("UAVSAR annotation grouping keeps local rasters and excludes escaping paths
         await rm(directory, { recursive: true, force: true });
     }
 });
+
+test("oversized annotations are not parsed or grouped", async () => {
+    const { mkdtemp, writeFile, rm } = await import("node:fs/promises");
+    const { tmpdir } = await import("node:os");
+    const path = await import("node:path");
+    const directory = await mkdtemp(
+        path.join(tmpdir(), "nasa-large-annotation-")
+    );
+    try {
+        const file = path.join(directory, "oversized.ann");
+        await writeFile(
+            file,
+            "slcHH = must-not-be-grouped.slc\n" + " ".repeat(5 * 1024 * 1024)
+        );
+        assert.deepEqual(await plugin.referencedFiles(file, {}), []);
+    } finally {
+        await rm(directory, { recursive: true, force: true });
+    }
+});
