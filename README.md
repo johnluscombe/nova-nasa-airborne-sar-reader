@@ -2,6 +2,7 @@
 
 # NASA Airborne SAR Reader
 
+[![CI](https://github.com/johnluscombe/nova-nasa-airborne-sar-reader/actions/workflows/ci.yml/badge.svg)](https://github.com/johnluscombe/nova-nasa-airborne-sar-reader/actions/workflows/ci.yml)
 [![Coverage](/../coverage/coverage.svg)](/../coverage/coverage-summary.json)
 
 A separately installed Nova plugin for NASA/JPL UAVSAR PolSAR products.
