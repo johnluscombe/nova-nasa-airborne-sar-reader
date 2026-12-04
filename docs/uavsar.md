@@ -1,5 +1,7 @@
 # UAVSAR polarimetric products
 
+For implementation details, see the [developer parsing guide](formats/uavsar.md).
+
 NASA Airborne SAR Reader opens local UAVSAR PolSAR `.ann` annotation files and their
 paired `.slc`, `.mlc`, and `.grd` binary rasters. Use **Add Image**, drag and drop,
 or import a ZIP containing the annotation and downloaded rasters. ZIP imports
